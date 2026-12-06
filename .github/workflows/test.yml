@@ -2,10 +2,7 @@ name: Test pipeline
 
 on:
   workflow_dispatch:
-  push:
-    branches:
-      - main
-      - feature
+ 
 
 jobs:
   first_job:
