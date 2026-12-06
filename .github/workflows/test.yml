@@ -5,4 +5,5 @@ branches: ["main","feature"]
     first_job:
       runs-on: ubuntu-latest
         steps:
-          echo: "running the test pipeline"
+          - name: "Step one"
+            run: "running the test pipeline"
