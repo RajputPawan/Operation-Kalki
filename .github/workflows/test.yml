@@ -1,6 +1,7 @@
 name: Test pipeline
 
-on: workflow-dispatch
+on:
+  workflow-dispatch:
   push:
     branches:
       - main
