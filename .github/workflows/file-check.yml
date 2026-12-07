@@ -12,9 +12,9 @@ jobs:
       - name: code checkout
         uses: actions/checkout@v4
      
-      - name: check if there is any .sh file is there
+      - name: check if there is any .sh file precense.
         run: |
-          if ls *.sh 1> /dev/null 2>&1; then
+          if find . -type f -name "*.sh" -print -quit | grep -q .; then
             echo "Shell scripts are present"
           else
             echo "No shell scripts found"
