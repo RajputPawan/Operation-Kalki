@@ -1,0 +1,13 @@
+name: Checking the presence of scripts
+on:
+  push:
+    branches:
+      - main  
+      - feature
+
+jobs:
+  scripts-check:
+    runs-on: ubuntu-latest  
+    steps:
+      - name: check if there is any .sh file is there
+        run: file -f *.sh
